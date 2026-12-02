@@ -2,15 +2,12 @@
 
 Aplicativo mobile para motoristas de veículos elétricos **encontrarem, compararem e escolherem** os melhores pontos de recarga no Brasil.
 
-**Repositório:** [github.com/eritonLongui/Guia-Flui---react-native](https://github.com/eritonLongui/Guia-Flui---react-native)
-
 ---
-
 ## Início rápido
 
 ```bash
-git clone git@github.com:eritonLongui/Guia-Flui---react-native.git
-cd Guia-Flui---react-native
+git clone git@github.com:heyIsaac/Guia-Flui.git "Guia Flui"
+cd "Guia Flui"
 npm run setup
 npx eas-cli whoami          # conta Expo; se for Google, use um Access Token (EXPO_TOKEN)
 npm run env:pull            # Maps + Supabase do EAS (mesmo do APK)
